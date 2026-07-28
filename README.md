@@ -1,6 +1,6 @@
 # Running a Multi-Tenant SaaS as a One-Person Platform Team — Architecture Notes
 
-Design decisions, trade-offs, and production results from the fitness-platform SaaS at **Moty** (Seoul), where I'm the sole engineer for everything server-side — the API, both web apps, the data layer, and the AWS infrastructure. (The member-facing mobile apps are built by a separate two-person Flutter team.)
+Design decisions, trade-offs, and production results from the fitness-platform SaaS at **Moty** (Seoul), where I'm the sole engineer behind the platform layer of all three company products — the API, both web apps, the data layer, and the AWS infrastructure. (The tablet and member apps are each owned by a dedicated Flutter developer.)
 
 > **Why this repo exists:** the code is proprietary and lives in a private company org, so I document the architecture instead. All numbers are real production figures (the same ones on my CV). Code, schemas, and internal identifiers are intentionally left out.
 
